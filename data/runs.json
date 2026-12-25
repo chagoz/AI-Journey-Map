@@ -1,0 +1,506 @@
+[
+  {
+    "entry": "Entry 01",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 001",
+    "status": "skipped",
+    "beats": 0,
+    "date": null,
+    "model": null
+  },
+  {
+    "entry": "Entry 02",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 03",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 04",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 05",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 06",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 07",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 08",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 09",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 10",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 11",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 12",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 13",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 14",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 15",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 16",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 17",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 18",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 19",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 20",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 21",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-06-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 22",
+    "status": "extracted",
+    "beats": 5,
+    "date": "2026-06-28",
+    "model": null
+  },
+  {
+    "entry": "Entry 23",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 24",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 25",
+    "status": "extracted",
+    "beats": 5,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 26",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 27",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 28",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 29",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 30",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 31",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 32",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 33",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 34",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 35",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 36",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 37",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 38",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 39",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-26",
+    "model": null
+  },
+  {
+    "entry": "Entry 40",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-09-30",
+    "model": null
+  },
+  {
+    "entry": "Entry 41",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-10-03",
+    "model": null
+  },
+  {
+    "entry": "Entry 42",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-10-03",
+    "model": null
+  },
+  {
+    "entry": "Entry 43",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 44",
+    "status": "extracted",
+    "beats": 4,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 45",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 46",
+    "status": "extracted",
+    "beats": 5,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 47",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 48",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 49",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 50",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 51",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 52",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 53",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 53 — Addendum",
+    "status": "no beats",
+    "beats": 0,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 54",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 55",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 56",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 57",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 58",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 59",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 60",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-13",
+    "model": null
+  },
+  {
+    "entry": "Entry 61",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-21",
+    "model": null
+  },
+  {
+    "entry": "Entry 62",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-11-21",
+    "model": null
+  },
+  {
+    "entry": "Entry 63",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 64",
+    "status": "extracted",
+    "beats": 1,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 65",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 66",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 67",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 68",
+    "status": "extracted",
+    "beats": 2,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 69",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  },
+  {
+    "entry": "Entry 70",
+    "status": "extracted",
+    "beats": 3,
+    "date": "2026-12-25",
+    "model": "claude-opus-5-6"
+  }
+]
