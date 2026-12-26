@@ -215,7 +215,8 @@ def command_new(args):
     for name in ("NOTION_TOKEN", "NOTION_VOICE_NOTES"):
         if not os.environ.get(name):
             stop(f"{name} is not set")
-    done = {r["entry"] for r in load(RUNS)} | {b["entry_ref"] for b in load(CORPUS)}
+    corpus = load(CORPUS)
+    done = {r["entry"] for r in load(RUNS)} | {b["entry_ref"] for b in corpus}
     notes = rows()
     titles = [n["entry"] for n in notes]
     twice = sorted({t for t in titles if titles.count(t) > 1})
@@ -237,6 +238,9 @@ def command_new(args):
                        "sha256": hashlib.sha256(text.encode()).hexdigest()})
         print(f"{note['entry']} | {note['date']} | {len(text.split())} words | {out / name}")
     (out / "manifest.json").write_text(dump(listed), encoding="utf-8")
+    if corpus:
+        print(f"Last processed entry: {max(done, key=number)}. "
+              f"Next beat_id: beat_{max(map(beat_number, corpus)) + 1:03d}.")
     print(f"{len(notes)} rows in Notion, {len(waiting)} to process.")
 
 
